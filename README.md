@@ -2,6 +2,8 @@
 
 **Stanford Probability for AI — Final Project | Baris Soy | December 2026**
 
+Python · NumPy · pandas · JavaScript · React
+
 A probabilistic machine learning study using historical healthcare data from 69,973 eligible patients to estimate recorded early hospital readmission risk at discharge.
 
 - **Interactive application:** [Explore the project on GitHub Pages](https://barissoy.github.io/hospital-readmission-prediction/).
@@ -215,11 +217,11 @@ This project represents a milestone in my progression from software engineering 
 
 Building on my academic background in Economics, I have continued to develop my technical and mathematical foundation through:
 
-- Stanford Code in Place (CS106A non credit)
+- Stanford Code in Place (CS106A)
 - Harvard CS50P
 - Google Data Analytics
 - Harvard FC1x Probability and statistics
-- Stanford Probability for AI (CS109 non credit)
+- Stanford Probability for AI (CS109)
 
 This project brings those areas together through probability theory, statistical inference, machine learning and interactive software development. It was accepted as my final project for Stanford Probability for AI and counted toward my [course certificate](https://pai.stanford.edu/pai1/certificate/lo97wo).
 
