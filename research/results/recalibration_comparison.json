@@ -1,0 +1,544 @@
+{
+  "selection_rule": "Recommend the adjusted model only if independent development log10 likelihood is higher AND weighted mean absolute ten-group calibration gap is lower. Otherwise prefer the unchanged model; student makes the final decision.",
+  "calibration_parameters": {
+    "initial_a": 0.0,
+    "initial_b": 1.0,
+    "a": 0.24217605366778594,
+    "b": 1.0983086260974126,
+    "iterations": 29,
+    "learning_rate": 9.210340371976176,
+    "history": [
+      {
+        "iteration": 0,
+        "score": -908.6673930119566
+      },
+      {
+        "iteration": 1,
+        "score": -908.482719637617
+      },
+      {
+        "iteration": 2,
+        "score": -908.4419585363028
+      },
+      {
+        "iteration": 5,
+        "score": -908.4306380747308
+      },
+      {
+        "iteration": 10,
+        "score": -908.4304510303501
+      },
+      {
+        "iteration": 20,
+        "score": -908.4304476161306
+      },
+      {
+        "iteration": 29,
+        "score": -908.4304476113067
+      }
+    ]
+  },
+  "calibration_fit": {
+    "patients": 6997,
+    "constant_baseline_probability": 0.09029847699154792,
+    "constant_baseline_score": -930.6473003544038,
+    "base_model": {
+      "patients": 6997,
+      "observed_count": 641,
+      "observed_rate": 0.09161069029584107,
+      "mean_predicted": 0.09000706756726029,
+      "score": -908.6673930119566,
+      "mean_score": -0.12986528412347528,
+      "weighted_mean_absolute_group_gap": 0.008533027094007965,
+      "groups": [
+        {
+          "group": 1,
+          "patients": 700,
+          "minimum_predicted": 0.03472927931100438,
+          "maximum_predicted": 0.06194678647048688,
+          "mean_predicted": 0.055352979631781755,
+          "observed_rate": 0.047142857142857146,
+          "observed_count": 33,
+          "expected_count": 38.74708574224723,
+          "observed_minus_predicted": -0.00821012248892461
+        },
+        {
+          "group": 2,
+          "patients": 700,
+          "minimum_predicted": 0.06194883861637205,
+          "maximum_predicted": 0.0686704042216515,
+          "mean_predicted": 0.06546486945178832,
+          "observed_rate": 0.07714285714285714,
+          "observed_count": 54,
+          "expected_count": 45.82540861625183,
+          "observed_minus_predicted": 0.011677987691068814
+        },
+        {
+          "group": 3,
+          "patients": 700,
+          "minimum_predicted": 0.06868803566827064,
+          "maximum_predicted": 0.07373355093402452,
+          "mean_predicted": 0.07121309276495871,
+          "observed_rate": 0.05857142857142857,
+          "observed_count": 41,
+          "expected_count": 49.8491649354711,
+          "observed_minus_predicted": -0.01264166419353014
+        },
+        {
+          "group": 4,
+          "patients": 700,
+          "minimum_predicted": 0.07373596285389725,
+          "maximum_predicted": 0.07858453440000304,
+          "mean_predicted": 0.07615765344255121,
+          "observed_rate": 0.07142857142857142,
+          "observed_count": 50,
+          "expected_count": 53.31035740978585,
+          "observed_minus_predicted": -0.004729082013979785
+        },
+        {
+          "group": 5,
+          "patients": 700,
+          "minimum_predicted": 0.07860080853023864,
+          "maximum_predicted": 0.08343955267026057,
+          "mean_predicted": 0.080927855892271,
+          "observed_rate": 0.09,
+          "observed_count": 63,
+          "expected_count": 56.6494991245897,
+          "observed_minus_predicted": 0.009072144107728997
+        },
+        {
+          "group": 6,
+          "patients": 700,
+          "minimum_predicted": 0.08344225348455242,
+          "maximum_predicted": 0.08875437676407297,
+          "mean_predicted": 0.08611247097480301,
+          "observed_rate": 0.09571428571428571,
+          "observed_count": 67,
+          "expected_count": 60.278729682362105,
+          "observed_minus_predicted": 0.009601814739482697
+        },
+        {
+          "group": 7,
+          "patients": 700,
+          "minimum_predicted": 0.08875723295211473,
+          "maximum_predicted": 0.09526041767947013,
+          "mean_predicted": 0.09190844726420408,
+          "observed_rate": 0.08285714285714285,
+          "observed_count": 58,
+          "expected_count": 64.33591308494286,
+          "observed_minus_predicted": -0.009051304407061228
+        },
+        {
+          "group": 8,
+          "patients": 699,
+          "minimum_predicted": 0.09528722210458615,
+          "maximum_predicted": 0.10435033372422377,
+          "mean_predicted": 0.09943610291503913,
+          "observed_rate": 0.10586552217453506,
+          "observed_count": 74,
+          "expected_count": 69.50583593761235,
+          "observed_minus_predicted": 0.00642941925949593
+        },
+        {
+          "group": 9,
+          "patients": 699,
+          "minimum_predicted": 0.10437033617385474,
+          "maximum_predicted": 0.1215523549013115,
+          "mean_predicted": 0.11151642965228575,
+          "observed_rate": 0.12017167381974249,
+          "observed_count": 84,
+          "expected_count": 77.94998432694774,
+          "observed_minus_predicted": 0.008655244167456735
+        },
+        {
+          "group": 10,
+          "patients": 699,
+          "minimum_predicted": 0.12167233900669723,
+          "maximum_predicted": 0.7212896675241856,
+          "mean_predicted": 0.1621280012988692,
+          "observed_rate": 0.16738197424892703,
+          "observed_count": 117,
+          "expected_count": 113.32747290790957,
+          "observed_minus_predicted": 0.005253972950057834
+        }
+      ]
+    },
+    "adjusted_model": {
+      "patients": 6997,
+      "observed_count": 641,
+      "observed_rate": 0.09161069029584107,
+      "mean_predicted": 0.09161071271442595,
+      "score": -908.4304476113067,
+      "mean_score": -0.12983142026744415,
+      "weighted_mean_absolute_group_gap": 0.00788093879021409,
+      "groups": [
+        {
+          "group": 1,
+          "patients": 700,
+          "minimum_predicted": 0.03199961981381884,
+          "maximum_predicted": 0.06051096130914296,
+          "mean_predicted": 0.053497240727865734,
+          "observed_rate": 0.047142857142857146,
+          "observed_count": 33,
+          "expected_count": 37.448068509506015,
+          "observed_minus_predicted": -0.006354383585008588
+        },
+        {
+          "group": 2,
+          "patients": 700,
+          "minimum_predicted": 0.060513166330613655,
+          "maximum_predicted": 0.06777135760359526,
+          "mean_predicted": 0.0643040975041372,
+          "observed_rate": 0.07714285714285714,
+          "observed_count": 54,
+          "expected_count": 45.01286825289604,
+          "observed_minus_predicted": 0.012838759638719943
+        },
+        {
+          "group": 3,
+          "patients": 700,
+          "minimum_predicted": 0.06779048752367592,
+          "maximum_predicted": 0.07328310809621455,
+          "mean_predicted": 0.0705362989608904,
+          "observed_rate": 0.05857142857142857,
+          "observed_count": 41,
+          "expected_count": 49.37540927262329,
+          "observed_minus_predicted": -0.011964870389461833
+        },
+        {
+          "group": 4,
+          "patients": 700,
+          "minimum_predicted": 0.07328574222981024,
+          "maximum_predicted": 0.07859656656665531,
+          "mean_predicted": 0.07593571809182877,
+          "observed_rate": 0.07142857142857142,
+          "observed_count": 50,
+          "expected_count": 53.15500266428013,
+          "observed_minus_predicted": -0.0045071466632573415
+        },
+        {
+          "group": 5,
+          "patients": 700,
+          "minimum_predicted": 0.07861444325393077,
+          "maximum_predicted": 0.08394406935435511,
+          "mean_predicted": 0.08117516974326325,
+          "observed_rate": 0.09,
+          "observed_count": 63,
+          "expected_count": 56.82261882028427,
+          "observed_minus_predicted": 0.008824830256736749
+        },
+        {
+          "group": 6,
+          "patients": 700,
+          "minimum_predicted": 0.08394705197944934,
+          "maximum_predicted": 0.08982949720106183,
+          "mean_predicted": 0.08690135830891452,
+          "observed_rate": 0.09571428571428571,
+          "observed_count": 67,
+          "expected_count": 60.83095081624016,
+          "observed_minus_predicted": 0.008812927405371193
+        },
+        {
+          "group": 7,
+          "patients": 700,
+          "minimum_predicted": 0.08983266843502734,
+          "maximum_predicted": 0.09707525987467806,
+          "mean_predicted": 0.09333854542302025,
+          "observed_rate": 0.08285714285714285,
+          "observed_count": 58,
+          "expected_count": 65.33698179611417,
+          "observed_minus_predicted": -0.010481402565877401
+        },
+        {
+          "group": 8,
+          "patients": 699,
+          "minimum_predicted": 0.09710520044290484,
+          "maximum_predicted": 0.10726734417747845,
+          "mean_predicted": 0.101751066965901,
+          "observed_rate": 0.10586552217453506,
+          "observed_count": 74,
+          "expected_count": 71.1239958091648,
+          "observed_minus_predicted": 0.0041144552086340574
+        },
+        {
+          "group": 9,
+          "patients": 699,
+          "minimum_predicted": 0.10728985378050186,
+          "maximum_predicted": 0.1267427120604857,
+          "mean_predicted": 0.11536220368422025,
+          "observed_rate": 0.12017167381974249,
+          "observed_count": 84,
+          "expected_count": 80.63818037526995,
+          "observed_minus_predicted": 0.0048094701355222425
+        },
+        {
+          "group": 10,
+          "patients": 699,
+          "minimum_predicted": 0.12687931166192354,
+          "maximum_predicted": 0.7835579823050264,
+          "mean_predicted": 0.17347078762011386,
+          "observed_rate": 0.16738197424892703,
+          "observed_count": 117,
+          "expected_count": 121.2560805464596,
+          "observed_minus_predicted": -0.00608881337118683
+        }
+      ]
+    },
+    "base_improvement_over_baseline": 21.979907342447177,
+    "adjusted_improvement_over_baseline": 22.216852743097093,
+    "adjustment_score_change": 0.23694540064991543,
+    "adjustment_group_gap_reduction": 0.0006520883037938758
+  },
+  "development_evaluation": {
+    "patients": 6997,
+    "constant_baseline_probability": 0.09029847699154792,
+    "constant_baseline_score": -892.524997491158,
+    "base_model": {
+      "patients": 6997,
+      "observed_count": 603,
+      "observed_rate": 0.08617979133914534,
+      "mean_predicted": 0.09049720830848372,
+      "score": -873.0306671787388,
+      "mean_score": -0.12477214051432596,
+      "weighted_mean_absolute_group_gap": 0.012704067649908885,
+      "groups": [
+        {
+          "group": 1,
+          "patients": 700,
+          "minimum_predicted": 0.03472927931100438,
+          "maximum_predicted": 0.06204138513160506,
+          "mean_predicted": 0.0553458775704594,
+          "observed_rate": 0.03571428571428571,
+          "observed_count": 25,
+          "expected_count": 38.74211429932158,
+          "observed_minus_predicted": -0.019631591856173684
+        },
+        {
+          "group": 2,
+          "patients": 700,
+          "minimum_predicted": 0.06204138513160506,
+          "maximum_predicted": 0.06924983268060352,
+          "mean_predicted": 0.06591156349606223,
+          "observed_rate": 0.06571428571428571,
+          "observed_count": 46,
+          "expected_count": 46.13809444724356,
+          "observed_minus_predicted": -0.00019727778177651423
+        },
+        {
+          "group": 3,
+          "patients": 700,
+          "minimum_predicted": 0.06924983268060352,
+          "maximum_predicted": 0.07441656752770726,
+          "mean_predicted": 0.07185638892300471,
+          "observed_rate": 0.041428571428571426,
+          "observed_count": 29,
+          "expected_count": 50.29947224610329,
+          "observed_minus_predicted": -0.030427817494433282
+        },
+        {
+          "group": 4,
+          "patients": 700,
+          "minimum_predicted": 0.07441656752770726,
+          "maximum_predicted": 0.0792491423884674,
+          "mean_predicted": 0.07678669867113797,
+          "observed_rate": 0.08285714285714285,
+          "observed_count": 58,
+          "expected_count": 53.75068906979658,
+          "observed_minus_predicted": 0.006070444186004886
+        },
+        {
+          "group": 5,
+          "patients": 700,
+          "minimum_predicted": 0.0792491423884674,
+          "maximum_predicted": 0.08389284487077613,
+          "mean_predicted": 0.08154810725996461,
+          "observed_rate": 0.07571428571428572,
+          "observed_count": 53,
+          "expected_count": 57.08367508197523,
+          "observed_minus_predicted": -0.005833821545678894
+        },
+        {
+          "group": 6,
+          "patients": 700,
+          "minimum_predicted": 0.08389284487077613,
+          "maximum_predicted": 0.08943629853613608,
+          "mean_predicted": 0.08661079659992431,
+          "observed_rate": 0.07571428571428572,
+          "observed_count": 53,
+          "expected_count": 60.62755761994702,
+          "observed_minus_predicted": -0.010896510885638588
+        },
+        {
+          "group": 7,
+          "patients": 700,
+          "minimum_predicted": 0.08943629853613608,
+          "maximum_predicted": 0.09628139217424012,
+          "mean_predicted": 0.09268631407400071,
+          "observed_rate": 0.11285714285714285,
+          "observed_count": 79,
+          "expected_count": 64.8804198518005,
+          "observed_minus_predicted": 0.020170828783142136
+        },
+        {
+          "group": 8,
+          "patients": 699,
+          "minimum_predicted": 0.09631155543825676,
+          "maximum_predicted": 0.10553965627529442,
+          "mean_predicted": 0.10057461711691117,
+          "observed_rate": 0.09585121602288985,
+          "observed_count": 67,
+          "expected_count": 70.30165736472091,
+          "observed_minus_predicted": -0.004723401094021321
+        },
+        {
+          "group": 9,
+          "patients": 699,
+          "minimum_predicted": 0.10557238115974922,
+          "maximum_predicted": 0.12274442081179526,
+          "mean_predicted": 0.11305893229245634,
+          "observed_rate": 0.12875536480686695,
+          "observed_count": 90,
+          "expected_count": 79.02819367242698,
+          "observed_minus_predicted": 0.015696432514410608
+        },
+        {
+          "group": 10,
+          "patients": 699,
+          "minimum_predicted": 0.12274887739989877,
+          "maximum_predicted": 0.6807539490425335,
+          "mean_predicted": 0.16073976091720307,
+          "observed_rate": 0.1473533619456366,
+          "observed_count": 103,
+          "expected_count": 112.35709288112494,
+          "observed_minus_predicted": -0.01338639897156646
+        }
+      ]
+    },
+    "adjusted_model": {
+      "patients": 6997,
+      "observed_count": 603,
+      "observed_rate": 0.08617979133914534,
+      "mean_predicted": 0.09215236875512643,
+      "score": -873.2190005120434,
+      "mean_score": -0.12479905681178267,
+      "weighted_mean_absolute_group_gap": 0.013464307756485867,
+      "groups": [
+        {
+          "group": 1,
+          "patients": 700,
+          "minimum_predicted": 0.03199961981381884,
+          "maximum_predicted": 0.060612614365213154,
+          "mean_predicted": 0.05348574116218886,
+          "observed_rate": 0.03571428571428571,
+          "observed_count": 25,
+          "expected_count": 37.440018813532205,
+          "observed_minus_predicted": -0.01777145544790315
+        },
+        {
+          "group": 2,
+          "patients": 700,
+          "minimum_predicted": 0.060612614365213154,
+          "maximum_predicted": 0.06840026975965009,
+          "mean_predicted": 0.06478715454461315,
+          "observed_rate": 0.06571428571428571,
+          "observed_count": 46,
+          "expected_count": 45.351008181229204,
+          "observed_minus_predicted": 0.0009271311696725654
+        },
+        {
+          "group": 3,
+          "patients": 700,
+          "minimum_predicted": 0.06840026975965009,
+          "maximum_predicted": 0.07402936605637261,
+          "mean_predicted": 0.07123706952140871,
+          "observed_rate": 0.041428571428571426,
+          "observed_count": 29,
+          "expected_count": 49.86594866498609,
+          "observed_minus_predicted": -0.029808498092837282
+        },
+        {
+          "group": 4,
+          "patients": 700,
+          "minimum_predicted": 0.07402936605637261,
+          "maximum_predicted": 0.07932689004976337,
+          "mean_predicted": 0.07662496877309898,
+          "observed_rate": 0.08285714285714285,
+          "observed_count": 58,
+          "expected_count": 53.63747814116928,
+          "observed_minus_predicted": 0.006232174084043876
+        },
+        {
+          "group": 5,
+          "patients": 700,
+          "minimum_predicted": 0.07932689004976337,
+          "maximum_predicted": 0.084444778253146,
+          "mean_predicted": 0.08185849762826639,
+          "observed_rate": 0.07571428571428572,
+          "observed_count": 53,
+          "expected_count": 57.30094833978647,
+          "observed_minus_predicted": -0.006144211913980666
+        },
+        {
+          "group": 6,
+          "patients": 700,
+          "minimum_predicted": 0.084444778253146,
+          "maximum_predicted": 0.0905868856125057,
+          "mean_predicted": 0.08745336673861831,
+          "observed_rate": 0.07571428571428572,
+          "observed_count": 53,
+          "expected_count": 61.217356717032814,
+          "observed_minus_predicted": -0.01173908102433259
+        },
+        {
+          "group": 7,
+          "patients": 700,
+          "minimum_predicted": 0.0905868856125057,
+          "maximum_predicted": 0.09821618404664437,
+          "mean_predicted": 0.09420532643854847,
+          "observed_rate": 0.11285714285714285,
+          "observed_count": 79,
+          "expected_count": 65.94372850698393,
+          "observed_minus_predicted": 0.018651816418594383
+        },
+        {
+          "group": 8,
+          "patients": 699,
+          "minimum_predicted": 0.09824990643240641,
+          "maximum_predicted": 0.1086063333989313,
+          "mean_predicted": 0.10302784294153874,
+          "observed_rate": 0.09585121602288985,
+          "observed_count": 67,
+          "expected_count": 72.01646221613558,
+          "observed_minus_predicted": -0.0071766269186488985
+        },
+        {
+          "group": 9,
+          "patients": 699,
+          "minimum_predicted": 0.10864319343675727,
+          "maximum_predicted": 0.12810028278686417,
+          "mean_predicted": 0.11710724831811388,
+          "observed_rate": 0.12875536480686695,
+          "observed_count": 90,
+          "expected_count": 81.8579665743616,
+          "observed_minus_predicted": 0.011648116488753066
+        },
+        {
+          "group": 10,
+          "patients": 699,
+          "minimum_predicted": 0.12810535989224167,
+          "maximum_predicted": 0.7453299020598603,
+          "mean_predicted": 0.17190158515651283,
+          "observed_rate": 0.1473533619456366,
+          "observed_count": 103,
+          "expected_count": 120.15920802440247,
+          "observed_minus_predicted": -0.024548223210876213
+        }
+      ]
+    },
+    "base_improvement_over_baseline": 19.494330312419265,
+    "adjusted_improvement_over_baseline": 19.30599697911464,
+    "adjustment_score_change": -0.18833333330462665,
+    "adjustment_group_gap_reduction": -0.0007602401065769822
+  },
+  "recommendation": "base"
+}

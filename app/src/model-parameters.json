@@ -1,0 +1,53 @@
+{
+  "model_id": "readmission-logistic-v1",
+  "frozen_date": "2026-12-17",
+  "research_question": "What is the probability of a recorded hospital readmission in fewer than 30 days, using the information available at discharge, for patients whose hospitalization included a diabetes diagnosis?",
+  "feature_order": [
+    "bias",
+    "age_midpoint",
+    "number_inpatient",
+    "number_emergency",
+    "time_in_hospital",
+    "num_medications",
+    "number_diagnoses"
+  ],
+  "coefficients": [
+    -3.4560498184838764,
+    0.008188122066202593,
+    0.3391012434753036,
+    0.05994311718606414,
+    0.04298115097569884,
+    0.004668030687712254,
+    0.03329847889068856
+  ],
+  "standardized_coefficients": [
+    -2.3567932061013726,
+    0.13087502989072444,
+    0.20444022649406532,
+    0.03211433939164601,
+    0.12587885160278886,
+    0.03854132733604197,
+    0.06665160915498465
+  ],
+  "training_standardization": {
+    "means": [
+      65.48078886121432,
+      0.17733044791964395,
+      0.10489567596259851,
+      4.262912906782083,
+      15.636539953452289,
+      7.221183291821485
+    ],
+    "population_std": [
+      15.983522086331131,
+      0.6028884600918737,
+      0.5357469030508161,
+      2.9286989469863114,
+      8.2564425802716,
+      2.0016412573615434
+    ]
+  },
+  "baseline_probability": 0.09029847699154792,
+  "training_rows": 48982,
+  "recalibration": "not retained; independent development score and calibration gap failed to improve"
+}

@@ -1,0 +1,195 @@
+{
+  "model_id": "readmission-logistic-v1",
+  "model": {
+    "patients": 6997,
+    "observed_count": 603,
+    "observed_rate": 0.08617979133914534,
+    "mean_predicted": 0.09049720830848372,
+    "score": -873.0306671787388,
+    "mean_score": -0.12477214051432596,
+    "weighted_mean_absolute_group_gap": 0.012704067649908885,
+    "groups": [
+      {
+        "group": 1,
+        "patients": 700,
+        "minimum_predicted": 0.03472927931100438,
+        "maximum_predicted": 0.06204138513160506,
+        "mean_predicted": 0.0553458775704594,
+        "observed_rate": 0.03571428571428571,
+        "observed_count": 25,
+        "expected_count": 38.74211429932158,
+        "observed_minus_predicted": -0.019631591856173684
+      },
+      {
+        "group": 2,
+        "patients": 700,
+        "minimum_predicted": 0.06204138513160506,
+        "maximum_predicted": 0.06924983268060352,
+        "mean_predicted": 0.06591156349606223,
+        "observed_rate": 0.06571428571428571,
+        "observed_count": 46,
+        "expected_count": 46.13809444724356,
+        "observed_minus_predicted": -0.00019727778177651423
+      },
+      {
+        "group": 3,
+        "patients": 700,
+        "minimum_predicted": 0.06924983268060352,
+        "maximum_predicted": 0.07441656752770726,
+        "mean_predicted": 0.07185638892300471,
+        "observed_rate": 0.041428571428571426,
+        "observed_count": 29,
+        "expected_count": 50.29947224610329,
+        "observed_minus_predicted": -0.030427817494433282
+      },
+      {
+        "group": 4,
+        "patients": 700,
+        "minimum_predicted": 0.07441656752770726,
+        "maximum_predicted": 0.0792491423884674,
+        "mean_predicted": 0.07678669867113797,
+        "observed_rate": 0.08285714285714285,
+        "observed_count": 58,
+        "expected_count": 53.75068906979658,
+        "observed_minus_predicted": 0.006070444186004886
+      },
+      {
+        "group": 5,
+        "patients": 700,
+        "minimum_predicted": 0.0792491423884674,
+        "maximum_predicted": 0.08389284487077613,
+        "mean_predicted": 0.08154810725996461,
+        "observed_rate": 0.07571428571428572,
+        "observed_count": 53,
+        "expected_count": 57.08367508197523,
+        "observed_minus_predicted": -0.005833821545678894
+      },
+      {
+        "group": 6,
+        "patients": 700,
+        "minimum_predicted": 0.08389284487077613,
+        "maximum_predicted": 0.08943629853613608,
+        "mean_predicted": 0.08661079659992431,
+        "observed_rate": 0.07571428571428572,
+        "observed_count": 53,
+        "expected_count": 60.62755761994702,
+        "observed_minus_predicted": -0.010896510885638588
+      },
+      {
+        "group": 7,
+        "patients": 700,
+        "minimum_predicted": 0.08943629853613608,
+        "maximum_predicted": 0.09628139217424012,
+        "mean_predicted": 0.09268631407400071,
+        "observed_rate": 0.11285714285714285,
+        "observed_count": 79,
+        "expected_count": 64.8804198518005,
+        "observed_minus_predicted": 0.020170828783142136
+      },
+      {
+        "group": 8,
+        "patients": 699,
+        "minimum_predicted": 0.09631155543825676,
+        "maximum_predicted": 0.10553965627529442,
+        "mean_predicted": 0.10057461711691117,
+        "observed_rate": 0.09585121602288985,
+        "observed_count": 67,
+        "expected_count": 70.30165736472091,
+        "observed_minus_predicted": -0.004723401094021321
+      },
+      {
+        "group": 9,
+        "patients": 699,
+        "minimum_predicted": 0.10557238115974922,
+        "maximum_predicted": 0.12274442081179526,
+        "mean_predicted": 0.11305893229245634,
+        "observed_rate": 0.12875536480686695,
+        "observed_count": 90,
+        "expected_count": 79.02819367242698,
+        "observed_minus_predicted": 0.015696432514410608
+      },
+      {
+        "group": 10,
+        "patients": 699,
+        "minimum_predicted": 0.12274887739989877,
+        "maximum_predicted": 0.6807539490425335,
+        "mean_predicted": 0.16073976091720307,
+        "observed_rate": 0.1473533619456366,
+        "observed_count": 103,
+        "expected_count": 112.35709288112494,
+        "observed_minus_predicted": -0.01338639897156646
+      }
+    ]
+  },
+  "baseline_probability": 0.09029847699154792,
+  "baseline_score": -892.524997491158,
+  "score_improvement_over_baseline": 19.494330312419265,
+  "relative_log_loss_reduction": 0.021841775151639257,
+  "subgroups": {
+    "age": [
+      {
+        "group": "0\u201339",
+        "patients": 449,
+        "rates_reported": true,
+        "observed_count": 24,
+        "observed_rate": 0.053452115812917596,
+        "mean_predicted": 0.05959967628485879,
+        "observed_minus_predicted": -0.006147560471941191
+      },
+      {
+        "group": "40\u201359",
+        "patients": 1932,
+        "rates_reported": true,
+        "observed_count": 137,
+        "observed_rate": 0.07091097308488613,
+        "mean_predicted": 0.0790814014624866,
+        "observed_minus_predicted": -0.008170428377600472
+      },
+      {
+        "group": "60\u201379",
+        "patients": 3303,
+        "rates_reported": true,
+        "observed_count": 299,
+        "observed_rate": 0.09052376627308507,
+        "mean_predicted": 0.09384432924392884,
+        "observed_minus_predicted": -0.0033205629708437656
+      },
+      {
+        "group": "80\u201399",
+        "patients": 1313,
+        "rates_reported": true,
+        "observed_count": 143,
+        "observed_rate": 0.10891089108910891,
+        "mean_predicted": 0.10944068908175014,
+        "observed_minus_predicted": -0.0005297979926412316
+      }
+    ],
+    "recorded_gender": [
+      {
+        "group": "Female",
+        "patients": 3713,
+        "rates_reported": true,
+        "observed_count": 320,
+        "observed_rate": 0.08618367896579585,
+        "mean_predicted": 0.09152965953518466,
+        "observed_minus_predicted": -0.005345980569388814
+      },
+      {
+        "group": "Male",
+        "patients": 3284,
+        "rates_reported": true,
+        "observed_count": 283,
+        "observed_rate": 0.0861753958587089,
+        "mean_predicted": 0.08932988449461632,
+        "observed_minus_predicted": -0.003154488635907421
+      },
+      {
+        "group": "Unknown/other",
+        "patients": 0,
+        "rates_reported": false
+      }
+    ]
+  },
+  "partition": "development_evaluation",
+  "frozen_model_sha256": "bae46b90733ee78f5ef45c761b34c8958c0c2eb0c8b25416d94b59c756f4517f"
+}

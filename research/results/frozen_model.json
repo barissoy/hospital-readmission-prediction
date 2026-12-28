@@ -1,0 +1,88 @@
+{
+  "model_id": "readmission-logistic-v1",
+  "frozen_date": "2026-12-17",
+  "research_question": "What is the probability of a recorded hospital readmission in fewer than 30 days, using the information available at discharge, for patients whose hospitalization included a diabetes diagnosis?",
+  "model": "unadjusted six-feature binary logistic regression, fitted on training data via MLE and gradient ascent",
+  "feature_order": [
+    "bias",
+    "age_midpoint",
+    "number_inpatient",
+    "number_emergency",
+    "time_in_hospital",
+    "num_medications",
+    "number_diagnoses"
+  ],
+  "coefficients": [
+    -3.4560498184838764,
+    0.008188122066202593,
+    0.3391012434753036,
+    0.05994311718606414,
+    0.04298115097569884,
+    0.004668030687712254,
+    0.03329847889068856
+  ],
+  "standardized_coefficients": [
+    -2.3567932061013726,
+    0.13087502989072444,
+    0.20444022649406532,
+    0.03211433939164601,
+    0.12587885160278886,
+    0.03854132733604197,
+    0.06665160915498465
+  ],
+  "training_standardization": {
+    "means": [
+      65.48078886121432,
+      0.17733044791964395,
+      0.10489567596259851,
+      4.262912906782083,
+      15.636539953452289,
+      7.221183291821485
+    ],
+    "population_std": [
+      15.983522086331131,
+      0.6028884600918737,
+      0.5357469030508161,
+      2.9286989469863114,
+      8.2564425802716,
+      2.0016412573615434
+    ]
+  },
+  "baseline_probability": 0.09029847699154792,
+  "training_rows": 48982,
+  "recalibration": "not retained; independent development score and calibration gap failed to improve",
+  "evaluation_plan": {
+    "primary_score": "sum log10 likelihood (higher is better); compare with training-estimated constant baseline; report mean score and relative log loss reduction",
+    "calibration": "ten approximately equal-size groups sorted by predicted risk, stable tie order; mean predicted probability compared with observed rate, counts, weighted mean absolute group gap",
+    "subgroup_method": "compare mean predicted probability with observed frequency within prespecified groups; descriptive subgroup average calibration, not proof of fairness",
+    "age_bands": [
+      [
+        0,
+        40
+      ],
+      [
+        40,
+        60
+      ],
+      [
+        60,
+        80
+      ],
+      [
+        80,
+        100
+      ]
+    ],
+    "recorded_gender_groups": [
+      "Female",
+      "Male",
+      "Unknown/other"
+    ],
+    "subgroup_minimum_n": 100,
+    "missing_data_rule": "stop rather than silently impute unexpected missing/invalid required features or outcomes; unknown/other recorded gender grouped separately",
+    "test_rule": "evaluate frozen model exactly once only after explicit student authorization; no model tuning or selection using locked test results"
+  },
+  "split_manifest_sha256": "d95e3ae74a552e798de3c779efaf4a1278d4cf667d2da89ac06dcbe8db74dce7",
+  "evaluation_script_sha256": "8fa386de6dfef83f6980870ad1c1b01fd2c3d2734b23c8c8a2099014efcbbb7a",
+  "evaluation_utility_sha256": "21cee63b3595934214a50bf530b63294d110b8a7bebbc50a527436bca0cec717"
+}

@@ -1,0 +1,234 @@
+{
+  "partition": "training",
+  "training_count": 48982,
+  "feature_order": [
+    "bias",
+    "age_midpoint",
+    "number_inpatient",
+    "number_emergency",
+    "time_in_hospital",
+    "num_medications",
+    "number_diagnoses"
+  ],
+  "initial_weights": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "objective": "sum log10 likelihood (updates use mean log10 likelihood)",
+  "learning_rate_rule": "1/L, L = maximum eigenvalue of X.T @ X / (4*n*ln(10))",
+  "stopping_rule": "max absolute gradient in standardized coordinates <= 1e-6",
+  "max_iterations": 10000,
+  "standardization": {
+    "means": [
+      65.48078886121432,
+      0.17733044791964395,
+      0.10489567596259851,
+      4.262912906782083,
+      15.636539953452289,
+      7.221183291821485
+    ],
+    "population_std": [
+      15.983522086331131,
+      0.6028884600918737,
+      0.5357469030508161,
+      2.9286989469863114,
+      8.2564425802716,
+      2.0016412573615434
+    ]
+  },
+  "training_base_probability": 0.09029847699154792,
+  "training_constant_baseline_score": -6450.448421945746,
+  "standardized": {
+    "parameters": [
+      -2.3567932061013726,
+      0.13087502989072444,
+      0.20444022649406532,
+      0.03211433939164601,
+      0.12587885160278886,
+      0.03854132733604197,
+      0.06665160915498465
+    ],
+    "learning_rate": 5.292917567543977,
+    "iterations": 58,
+    "converged": true,
+    "final_score": -6328.490108012608,
+    "gradient_norm": 9.122333921905541e-07,
+    "elapsed_seconds": 0.018549789000019246,
+    "history": [
+      {
+        "iteration": 0,
+        "score": -14745.051247613126,
+        "max_abs_standardized_gradient": 0.1779311106699289
+      },
+      {
+        "iteration": 1,
+        "score": -8764.056164473226,
+        "max_abs_standardized_gradient": 0.08283418407497914
+      },
+      {
+        "iteration": 2,
+        "score": -7360.439393524359,
+        "max_abs_standardized_gradient": 0.04845373355655148
+      },
+      {
+        "iteration": 5,
+        "score": -6501.359812969617,
+        "max_abs_standardized_gradient": 0.016805145480933776
+      },
+      {
+        "iteration": 10,
+        "score": -6347.560841558873,
+        "max_abs_standardized_gradient": 0.004979768963451766
+      },
+      {
+        "iteration": 20,
+        "score": -6328.9579350801,
+        "max_abs_standardized_gradient": 0.0007001790770045943
+      },
+      {
+        "iteration": 50,
+        "score": -6328.490133318228,
+        "max_abs_standardized_gradient": 3.5297484475800066e-06
+      },
+      {
+        "iteration": 58,
+        "score": -6328.490108012608,
+        "max_abs_standardized_gradient": 9.122333921905541e-07
+      }
+    ]
+  },
+  "raw": {
+    "parameters": [
+      -0.10964667375981078,
+      -0.0200296561827394,
+      0.10994293195538483,
+      0.012239793720338737,
+      0.044049634188220506,
+      -0.012510199951906836,
+      -0.1168681101104919
+    ],
+    "learning_rate": 0.001898370085310206,
+    "iterations": 10000,
+    "converged": false,
+    "final_score": -6747.778439655975,
+    "gradient_norm": 0.022035536981807175,
+    "elapsed_seconds": 2.6383874390000415,
+    "history": [
+      {
+        "iteration": 0,
+        "score": -14745.051247613126,
+        "max_abs_standardized_gradient": 0.1779311106699289
+      },
+      {
+        "iteration": 1,
+        "score": -7398.773284605192,
+        "max_abs_standardized_gradient": 0.039843808321345334
+      },
+      {
+        "iteration": 2,
+        "score": -7052.366942566159,
+        "max_abs_standardized_gradient": 0.029826335956016768
+      },
+      {
+        "iteration": 5,
+        "score": -6901.156107518309,
+        "max_abs_standardized_gradient": 0.029184292304123827
+      },
+      {
+        "iteration": 10,
+        "score": -6888.956917620783,
+        "max_abs_standardized_gradient": 0.028785632063135915
+      },
+      {
+        "iteration": 20,
+        "score": -6887.354580693909,
+        "max_abs_standardized_gradient": 0.02862068116499215
+      },
+      {
+        "iteration": 50,
+        "score": -6883.80320510864,
+        "max_abs_standardized_gradient": 0.028347587629462993
+      },
+      {
+        "iteration": 100,
+        "score": -6879.036550303162,
+        "max_abs_standardized_gradient": 0.027968990762019055
+      },
+      {
+        "iteration": 200,
+        "score": -6871.936550332817,
+        "max_abs_standardized_gradient": 0.027411411712767987
+      },
+      {
+        "iteration": 500,
+        "score": -6857.101941197999,
+        "max_abs_standardized_gradient": 0.026519425633954957
+      },
+      {
+        "iteration": 1000,
+        "score": -6838.608396098683,
+        "max_abs_standardized_gradient": 0.025781681923661936
+      },
+      {
+        "iteration": 2000,
+        "score": -6813.484936278461,
+        "max_abs_standardized_gradient": 0.024791477101456842
+      },
+      {
+        "iteration": 3000,
+        "score": -6797.552028888298,
+        "max_abs_standardized_gradient": 0.02407077698982608
+      },
+      {
+        "iteration": 4000,
+        "score": -6786.409678761741,
+        "max_abs_standardized_gradient": 0.0235331524119166
+      },
+      {
+        "iteration": 5000,
+        "score": -6777.818093347814,
+        "max_abs_standardized_gradient": 0.02312489378430368
+      },
+      {
+        "iteration": 6000,
+        "score": -6770.635673415766,
+        "max_abs_standardized_gradient": 0.022808455546372314
+      },
+      {
+        "iteration": 7000,
+        "score": -6764.2777757597305,
+        "max_abs_standardized_gradient": 0.022557428646619068
+      },
+      {
+        "iteration": 8000,
+        "score": -6758.442360198311,
+        "max_abs_standardized_gradient": 0.02235313930854962
+      },
+      {
+        "iteration": 9000,
+        "score": -6752.971010258499,
+        "max_abs_standardized_gradient": 0.022182325389317487
+      },
+      {
+        "iteration": 10000,
+        "score": -6747.778439655975,
+        "max_abs_standardized_gradient": 0.022035536981807175
+      }
+    ]
+  },
+  "standardized_parameters_converted_to_original_units": [
+    -3.4560498184838764,
+    0.008188122066202593,
+    0.3391012434753036,
+    0.05994311718606414,
+    0.04298115097569884,
+    0.004668030687712254,
+    0.03329847889068856
+  ],
+  "raw_equivalent_max_prediction_difference": 2.220446049250313e-16
+}

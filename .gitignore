@@ -1,0 +1,41 @@
+# Python environments, caches and local configuration
+.venv/
+.venv-*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.mypy_cache/
+.ruff_cache/
+.env
+.env.*
+!.env.example
+
+# Do not commit patient-level data or any recreated splits
+data/
+raw/
+raw_data/
+readmission_splits/
+locked/
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.pkl
+*.pickle
+*.xlsx
+
+# JavaScript dependencies and generated builds
+node_modules/
+dist/
+.vite/
+npm-debug.log*
+
+# Local editor, OS and temporary files
+.DS_Store
+.vscode/
+.idea/
+*.log
+*.zip
+*.mp4

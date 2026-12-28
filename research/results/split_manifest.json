@@ -1,0 +1,42 @@
+{
+  "source_sha256": "0689e7ec031237dc63031b938805c48377748761a3b26acab621567afa24df97",
+  "seed": 42,
+  "random_generator": "numpy.default_rng (PCG64)",
+  "numpy_version": "2.3.5",
+  "pandas_version": "2.2.3",
+  "selection_rule": "first source-row encounter per patient, then exclusions",
+  "excluded_discharge_codes": [
+    11,
+    13,
+    14,
+    19,
+    20,
+    21
+  ],
+  "raw_encounters": 101766,
+  "unique_patients": 71518,
+  "eligible_patients": 69973,
+  "excluded_patients": 1545,
+  "partitions": {
+    "locked_test": {
+      "rows": 6997,
+      "path": "locked/locked_test.csv",
+      "sha256": "a1e66b98ebae8c42b5fe327cf9dcd6af30eaf45e0b60b9e82bba4e11dc6e5687"
+    },
+    "calibration_fit": {
+      "rows": 6997,
+      "path": "calibration_fit.csv",
+      "sha256": "72abbbfb50e82c895065d29b5878377afaf0e6d44c9cfff2c9a920c37ce83975"
+    },
+    "development_evaluation": {
+      "rows": 6997,
+      "path": "development_evaluation.csv",
+      "sha256": "608eab0c69df08d7128de1ba2dc944e67766cee874d5dfe437c65828971a8a11"
+    },
+    "training": {
+      "rows": 48982,
+      "path": "training.csv",
+      "sha256": "dc5cd5e2e5e0ebd1c48940e2d7c3228db2a181989cfb79bb2f0e6988dd01164a"
+    }
+  }
+}
