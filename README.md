@@ -1,6 +1,6 @@
 # How Predictable Is 30-Day Readmission in Diabetes?
 
-**Stanford Probability for AI — Final Project | Baris Soy | December 2026**
+**Stanford Probability for AI - Final Project | Baris Soy | December 2026**
 
 Python · NumPy · pandas · JavaScript · React
 
@@ -8,8 +8,9 @@ A probabilistic machine learning study using historical healthcare data from 69,
 
 - **Interactive application:** [Explore the project on GitHub Pages](https://barissoy.github.io/hospital-readmission-prediction/).
 - **Video demo:** [Watch the 60-second presentation](https://www.youtube.com/watch?v=9r87guF6ejs).
-- **Research article:** Medium article forthcoming.
-- **Course certificate:** [Stanford Probability for AI certificate](https://pai.stanford.edu/pai1/certificate/lo97wo).
+- **Research article:** [The Improvement I Didn't Keep](https://medium.com/@barissoy/the-improvement-i-didnt-keep-1dd9b386c87a).
+- **Course certificate:** [Stanford PAI certificate](https://pai.stanford.edu/pai1/certificate/lo97wo).
+- **Final project:** [Stanford PAI project showcase](https://pai.stanford.edu/pai1/showcase/lo97wo).
 
 ![Observed early readmissions per 100 patients in the lowest predicted-risk tenth, overall test set and highest predicted-risk tenth](assets/Readmission_Thumbnail_Editorial.png)
 
@@ -93,7 +94,9 @@ The study uses the **Diabetes 130-US Hospitals for Years 1999–2008** dataset f
 - Unit of analysis: one retained encounter per patient, selected by first source-row order before exclusions; chronology cannot be independently confirmed.
 - Prediction target: the recorded `<30` readmission category (1); other recorded categories, `NO` and `>30` (0).
 
-**Citation:** Clore, J., Cios, K., DeShazo, J., & Strack, B. (2014). *Diabetes 130-US Hospitals for Years 1999–2008*. UCI Machine Learning Repository. [DOI: 10.24432/C5230J](https://doi.org/10.24432/C5230J). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+**Dataset Citation:** Clore, J., Cios, K., DeShazo, J., & Strack, B. (2014). *Diabetes 130-US Hospitals for Years 1999–2008*. UCI Machine Learning Repository. [DOI: 10.24432/C5230J](https://doi.org/10.24432/C5230J). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+**Original Study:** Strack, B., DeShazo, J. P., Gennings, C., Olmo, J. L., Ventura, S., Cios, K. J., & Clore, J. N. (2014). *Impact of HbA1c Measurement on Hospital Readmission Rates: Analysis of 70,000 Clinical Database Patient Records*. BioMed Research International, 2014, 781670. [DOI: 10.1155/2014/781670](https://doi.org/10.1155/2014/781670).
 
 Download the source data directly from [UCI](https://archive.ics.uci.edu/dataset/296/diabetes-130-us-hospitals-for-years-1999-2008). This repository distributes derived aggregate statistics and fitted parameters, not patient-level records.
 
@@ -239,10 +242,11 @@ See [AI assistance and student decisions](docs/ai-assistance.md) for the origina
 
 - [Interactive application](https://barissoy.github.io/hospital-readmission-prediction/)
 - [60-second video demo](https://www.youtube.com/watch?v=9r87guF6ejs)
-- Medium research article — forthcoming
-- [Stanford Probability for AI certificate](https://pai.stanford.edu/pai1/certificate/lo97wo)
-- Stanford project showcase — link to be added when available
+- [Research article - The Improvement I Didn't Keep](https://medium.com/@barissoy/the-improvement-i-didnt-keep-1dd9b386c87a)
+- [Stanford certificate](https://pai.stanford.edu/pai1/certificate/lo97wo)
+- [Stanford project showcase](https://pai.stanford.edu/pai1/showcase/lo97wo)
 - [UCI source dataset](https://archive.ics.uci.edu/dataset/296/diabetes-130-us-hospitals-for-years-1999-2008)
+- [Original academic study](https://doi.org/10.1155/2014/781670)
 - [GitHub profile and other portfolio projects](https://github.com/barissoy)
 
 ## Author
