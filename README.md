@@ -261,7 +261,7 @@ AI was used as a learning aid, research and implementation assistant, and presen
 - Claude audited the application and helped refine its design, code, presentation and video script.
 - Hermes trimmed and captioned my recorded video.
 
-See [AI assistance and student decisions](docs/ai-assistance.md) for the original submission disclosure and further details.
+See [AI assistance and author decisions](docs/ai-assistance.md) for the original submission disclosure and further details.
 
 ## Links
 

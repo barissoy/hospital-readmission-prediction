@@ -11,7 +11,7 @@ The author noted a pre-data expectation of approximately 5% early readmission ri
 | Partition | Patients |
 |---|---:|
 | Training | 48,982 |
-| Calibration development | 6,997 |
+| Calibration fit | 6,997 |
 | Independent development evaluation | 6,997 |
 | Locked test | 6,997 |
 
@@ -25,7 +25,7 @@ The baseline predicts the training readmission rate (4,423/48,982 = 9.03%) for e
 
 Calibration was evaluated with ten approximately equal-sized groups ranked by predicted risk. The weighted mean absolute difference between group mean probability and group observed frequency was reported in percentage points.
 
-A two-parameter logistic recalibration was fitted on the calibration development partition. Before independent development evaluation, the selection criterion required both an improved log10 likelihood and a smaller calibration gap. The adjustment did not meet the criterion; the original model was retained. The difference was small and does not establish that recalibration is generally harmful.
+A two-parameter logistic recalibration was fitted on the calibration fit partition. Before independent development evaluation, the selection criterion required both an improved log10 likelihood and a smaller calibration gap. The adjustment did not meet the criterion; the original model was retained. The difference was small and does not establish that recalibration is generally harmful.
 
 The model, constant baseline, code and planned test evaluation were frozen before the locked test set was opened once on December 17, 2026. The test evaluation is archived, including the one-time audit marker and SHA-256 hashes. No new training or test evaluation was undertaken for the public website. The exact historical score and calibration metrics are in [locked_test_results.json](../research/results/locked_test_results.json).
 
