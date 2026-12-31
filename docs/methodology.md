@@ -4,7 +4,7 @@
 
 Estimate the probability of a recorded hospital readmission in fewer than 30 days after an eligible hospital encounter that included a diabetes diagnosis. The original dataset has 101,766 encounter rows. One first-listed encounter per patient was retained according to source-row order; chronological sequence cannot be independently verified. Excluding death/hospice discharge codes 11, 13, 14, 19, 20 and 21 left 69,973 patients. Outcomes are 1 for the dataset's `<30` category; the other recorded outcomes are coded 0.
 
-The student reported a pre-data expectation of approximately 5% readmission risk with 60% subjective confidence. This was not a model prior or model initialization.
+The author noted a pre-data expectation of approximately 5% early readmission risk with 60% subjective confidence. This expectation was used neither as a model prior nor for model initialization.
 
 ## Split and model
 
