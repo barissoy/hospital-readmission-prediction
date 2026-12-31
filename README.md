@@ -182,20 +182,45 @@ The test decision was made before opening the test set. The historical evaluatio
 
 ### Research environment
 
-Python 3.12.16 was selected for public packaging; NumPy 2.3.5 and pandas 2.2.3 match the original research archive.
+The research package uses Python 3.12, NumPy 2.3.5 and pandas 2.2.3.
+Python 3.12.16 is specified in `.python-version` for reproducibility
+of the public package.
+
+From the repository root, create a virtual environment:
 
 ```bash
-pyenv local 3.12.16
 python -m venv .venv
+```
+
+Activate the environment on macOS or Linux:
+
+```bash
 source .venv/bin/activate
+```
+
+Or on Windows (PowerShell):
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+Install the research dependencies:
+
+```bash
 python -m pip install -r requirements.txt
 ```
 
-The archived analysis is read-only. To experiment with the original scripts on a separate copy of the public data, follow [research/README.md](research/README.md). Do not overwrite the historical locked-test results or execute the official test evaluation again.
+Python version managers such as pyenv may optionally be used
+to select the interpreter.
+
+To reproduce the development-stage analysis without modifying the
+historical research archive, follow [research/README.md](research/README.md).
+Do not overwrite the archived results or reopen the historical locked test set.
 
 ### React application
 
-The deployment workflow uses Node.js 24; the local portfolio preview was tested using Node.js 26.
+Node.js 24 is recommended and is used by the automated deployment workflow.
+The application also supports Node.js 26.
 
 ```bash
 cd app

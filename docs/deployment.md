@@ -1,12 +1,73 @@
-# Deploy the portfolio application
+# Application Deployment
 
-Use the public repository `barissoy/hospital-readmission-prediction`. The original app component and five JSON imports are unchanged. The deployment wrapper uses React 18.3.1 (matching the course starter) and Vite 8.4.6, with relative asset paths for GitHub project Pages URLs.
+The application is a standalone React/Vite website that uses frozen
+model parameters and aggregate research results stored locally in JSON files.
 
-1. Open the repository root in VSCodium. Check `git status` and confirm no raw data, patient-level splits, virtual environments or node_modules are staged.
-2. From `app/`, run `npm ci`, `npm run build` and `npm run preview`. Inspect the production preview locally, including the explorer, calibration and navigation. Node 24 is selected in `app/.node-version`.
-3. Create an empty public GitHub repository named `hospital-readmission-prediction` (do not initialize a competing README). Review licensing decisions before making source public.
-4. From the repository root, initialize Git on `main`, commit the reviewed files and add the remote `https://github.com/barissoy/hospital-readmission-prediction.git`. Push `main`.
-5. In GitHub repository Settings → Pages, choose **GitHub Actions** as the source under Build and deployment. The provided workflow builds only the front end and publishes `app/dist`. If the initial workflow ran before Pages was enabled, re-run it from Actions.
-6. Open `https://barissoy.github.io/hospital-readmission-prediction/`, check the final layout and test the controls. Only after the URL works, use it in the Medium article and LinkedIn announcement.
+The published application is available at:
 
-The standalone site uses a static React build; no Python server, database, domain purchase, API key or accounting service is needed. Do not upload patient-level records.
+https://barissoy.github.io/hospital-readmission-prediction/
+
+## Prerequisites
+
+- Git
+- Node.js 24 (recommended; used by the deployment workflow)
+- npm
+
+The application does not require Python, a database, an API key or a backend server.
+
+## Local Development
+
+Clone the repository:
+
+```bash
+git clone https://github.com/barissoy/hospital-readmission-prediction.git
+cd hospital-readmission-prediction/app
+```
+
+Install dependencies and start the development server:
+
+```bash
+npm ci
+npm run dev
+```
+
+Open the local URL displayed in the terminal.
+
+## Production Build
+
+From the `app/` directory, run:
+
+```bash
+npm run build
+npm run preview
+```
+
+The production build is generated in `app/dist/`.
+
+Verify that the application loads correctly, including the model explorer,
+calibration charts, navigation and interactive controls.
+
+## Deployment to GitHub Pages
+
+1. Fork the repository or use a GitHub repository containing the project files.
+2. Enable GitHub Actions if necessary.
+3. Open the repository's **Settings → Pages**.
+4. Under **Build and deployment**, select **GitHub Actions** as the source.
+5. Run the provided workflow from the Actions tab or push a commit to `main`.
+6. Open the deployment URL reported by GitHub Pages and verify that the
+   production application functions correctly.
+
+The workflow is defined in `.github/workflows/deploy.yml`.
+It installs the frontend dependencies, builds the application and
+publishes `app/dist/`.
+
+Vite is configured to use relative asset paths, allowing deployment
+under a GitHub Pages project URL.
+
+## Data and Privacy
+
+The application uses only frozen model coefficients and aggregate
+research results. It does not retrain the model or access patient-level data.
+
+Do not commit or deploy raw healthcare records, recreated patient-level
+partitions, virtual environments or generated dependency directories.

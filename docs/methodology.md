@@ -2,7 +2,7 @@
 
 ## Question and scope
 
-Estimate the probability of a recorded hospital readmission in fewer than 30 days after an eligible hospital encounter that included a diabetes diagnosis. The original dataset has 101,766 encounter rows. One first recorded encounter per patient was retained (first source-row order, not independently verified chronological dates). Excluding death/hospice discharge codes 11, 13, 14, 19, 20 and 21 left 69,973 patients. Outcomes are 1 for the dataset's `<30` category; the other recorded outcomes are coded 0.
+Estimate the probability of a recorded hospital readmission in fewer than 30 days after an eligible hospital encounter that included a diabetes diagnosis. The original dataset has 101,766 encounter rows. One first-listed encounter per patient was retained according to source-row order; chronological sequence cannot be independently verified. Excluding death/hospice discharge codes 11, 13, 14, 19, 20 and 21 left 69,973 patients. Outcomes are 1 for the dataset's `<30` category; the other recorded outcomes are coded 0.
 
 The student reported a pre-data expectation of approximately 5% readmission risk with 60% subjective confidence. This was not a model prior or model initialization.
 
@@ -33,7 +33,7 @@ Age and recorded gender were reviewed descriptively as subgroup evaluation chara
 
 ## Data and reproducibility
 
-The public archive contains only aggregate statistics and frozen parameter records, not raw encounters or patient-level partitions. The six original scripts are preserved; the frozen model JSON and the original evaluation plan are also retained. The frozen JSON was assembled from the approved training and evaluation choices, rather than emitted by a separate seventh training script.
+The public archive contains only aggregate statistics and frozen parameter records, not raw encounters or patient-level partitions. The six original scripts are preserved; the frozen model JSON and the original evaluation plan are also retained. The frozen model JSON records the selected model coefficients, preprocessing parameters, baseline probability and prespecified evaluation protocol.
 
 NumPy 2.3.5 and pandas 2.2.3 match the research record. Python 3.12.16 is the selected patched interpreter for the portfolio package; the original interpreter version is not established by the saved split manifest. A replication should use the same dataset and recorded dependency versions where supported but is not a second opening of the historical test or evidence of independent validation.
 

@@ -15,11 +15,14 @@ The `results/` directory contains the original aggregate research artifacts, a f
 
 Files are intentionally organized separately from the original scripts' working-directory output paths. The scripts were written to execute from one working directory, not from this public archive. The raw CSVs and locked patient-level partition are not distributed.
 
-## Optional independent educational replication
+## Local Replication - Development Only
 
-If you choose to study the implementation, download the source CSV from UCI (see the root README), make a separate local practice working directory outside the repository, copy the six Python scripts into it, activate your research virtual environment and install the root `requirements.txt`. A practice copy is not the historical evaluation.
-
-In that practice directory, these commands demonstrate preparation, fitting and development-only evaluation:
+1. Download the original dataset from UCI using the link in the main README.
+2. Extract the `diabetic_data.csv` file without modifying it.
+3. Create a separate working directory outside the repository.
+4. Copy research scripts 01 through 05 into that directory.
+5. Activate a Python virtual environment with the dependencies specified in the repository's `requirements.txt`.
+6. Run the development-stage commands below from the separate working directory.
 
 ```bash
 python 01_prepare_and_split.py /path/to/diabetic_data.csv --seed 42
